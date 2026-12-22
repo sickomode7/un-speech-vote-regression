@@ -1,0 +1,34 @@
+{
+  "model": "FacebookAI/roberta-base",
+  "max_length": 384,
+  "epochs": 4,
+  "learning_rate": 2e-05,
+  "seed": 17,
+  "split": {
+    "train": "1-60",
+    "validation": "61-68",
+    "test_planned": "69-77",
+    "test_observed": "69-74 (vote source ends at session 74)"
+  },
+  "baseline": {
+    "validation": {
+      "spearman_rho": 0.5008211593957272,
+      "mae": 0.15350697215435954
+    },
+    "test": {
+      "spearman_rho": 0.542832698489467,
+      "mae": 0.1421024947634431
+    }
+  },
+  "roberta": {
+    "validation": {
+      "spearman_rho": 0.5743853931910509,
+      "mae": 0.12483193148033589
+    },
+    "test": {
+      "spearman_rho": 0.625443191290209,
+      "mae": 0.1115573367649341,
+      "rho_gain_vs_country_mean": 0.08261049280074195
+    }
+  }
+}

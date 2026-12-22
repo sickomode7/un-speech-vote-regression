@@ -1,0 +1,7 @@
+data/raw/*
+data/processed/*
+results/*
+!results/.gitkeep
+__pycache__/
+.venv/
+.uv-cache/

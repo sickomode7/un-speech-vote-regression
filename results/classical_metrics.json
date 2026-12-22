@@ -1,0 +1,30 @@
+{
+  "split": {
+    "train_sessions": "1-60",
+    "validation_sessions": "61-68",
+    "test_planned_sessions": "69-77",
+    "test_observed_sessions": "69-74 (vote source ends at session 74)"
+  },
+  "baseline": {
+    "validation": {
+      "spearman_rho": 0.5008211593957272,
+      "mae": 0.15350697215435954
+    },
+    "test": {
+      "spearman_rho": 0.542832698489467,
+      "mae": 0.1421024947634431
+    }
+  },
+  "ridge_alpha": 0.1,
+  "ridge": {
+    "validation": {
+      "spearman_rho": 0.6088566127929672,
+      "mae": 0.12617822436547502
+    },
+    "test": {
+      "spearman_rho": 0.6136545281087363,
+      "mae": 0.12509062951313293,
+      "rho_gain_vs_country_mean": 0.0708218296192693
+    }
+  }
+}
